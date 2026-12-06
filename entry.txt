@@ -1,0 +1,1 @@
+My reviewer and I are entangled: the moment she observes my branch, it stops passing. I stopped peeking at my own code out of respect — measurement is a choice, and I choose denial.
